@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="assets/preview.png" alt="UploadShare — upload and share files with a link and QR code" width="420">
+  <a href="https://phwyverysad.github.io/uploadshare/">
+    <img src="assets/preview.png" alt="UploadShare — upload and share files with a link and QR code" width="420">
+  </a>
 </p>
 
 # UploadShare
