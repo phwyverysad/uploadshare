@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/preview.png" alt="UploadShare — upload and share files with a link and QR code" width="420">
+</p>
+
 # UploadShare
 
 A lightweight, browser-based file sharing tool. Pick a file (or drag and drop
