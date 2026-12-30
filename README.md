@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://phwyverysad.github.io/uploadshare/">
-    <img src="assets/preview.png" alt="UploadShare — upload and share files with a link and QR code" width="420">
+    <img src="assets/preview.png" alt="UploadShare — upload and share files with a link and QR code" width="680">
   </a>
 </p>
 
