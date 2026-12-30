@@ -4,8 +4,6 @@ A lightweight, browser-based file sharing tool. Pick a file (or drag and drop
 it), upload it, and instantly get a **download link + QR code** to share with
 anyone — no account or sign-up required.
 
-**Live demo:** https://uploadshare-two.vercel.app
-
 ## Features
 
 - **Drag & drop or click to upload** — with file name and size preview before uploading
